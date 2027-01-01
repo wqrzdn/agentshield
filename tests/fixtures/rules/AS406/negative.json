@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["neg_a.js"] },
+    "b": { "command": "node", "args": ["-e", "console.log(1)"] }
+  }
+}

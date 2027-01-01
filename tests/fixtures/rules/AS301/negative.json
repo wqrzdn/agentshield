@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "a": { "url": "https://mcp.example.com/sse" },
+    "b": { "url": "http://localhost:3000/mcp" },
+    "c": { "url": "http://127.0.0.1:8000/mcp" },
+    "d": { "url": "http://[::1]:8000/mcp" },
+    "e": { "url": "http://dev.localhost/mcp" },
+    "f": { "url": "wss://tools.example.org/ws" },
+    "g": { "command": "node", "args": ["server.js"] },
+    "h": { "url": "${env:MCP_URL}" }
+  }
+}

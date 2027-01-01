@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["server.js"], "env": { "NODE_TLS_REJECT_UNAUTHORIZED": "1" } },
+    "b": { "command": "node", "args": ["server.js"], "env": { "NODE_EXTRA_CA_CERTS": "./certs/internal-ca.pem" } },
+    "c": { "command": "npx", "args": ["example-mcp@1.0.0", "-k", "mykey"] },
+    "d": { "command": "curl", "args": ["-sS", "https://example.com/data"] },
+    "e": { "command": "docker", "args": ["run", "-e", "NODE_ENV=production", "example/mcp:1.0"] },
+    "f": { "command": "node", "args": ["server.js", "--insecure-http-parser-check"] },
+    "g": { "command": "python", "args": ["server.py"], "env": { "PYTHONHTTPSVERIFY": "1" } }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["some-mcp"] },
+    "b": { "command": "npx", "args": ["-y", "@scope/pkg@^1.2.0"] },
+    "c": { "command": "uvx", "args": ["some-mcp-server"] },
+    "d": { "command": "pipx", "args": ["run", "some-tool"] },
+    "e": { "command": "bunx", "args": ["some-mcp@latest"] },
+    "f": { "command": "pnpm", "args": ["dlx", "some-mcp"] },
+    "g": { "command": "docker", "args": ["run", "-i", "--rm", "-e", "K", "example/mcp"] },
+    "h": { "command": "docker", "args": ["run", "-i", "example/mcp:latest"] }
+  }
+}

@@ -1,0 +1,7 @@
+- id: agentshield
+  name: AgentShield (MCP / agent config audit)
+  description: Static security audit of MCP and agent configuration files. Nothing is executed.
+  entry: agentshield scan .
+  language: python
+  pass_filenames: false
+  always_run: true

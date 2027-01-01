@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "fine": { "command": "echo", "args": ["hi"] }
+  }
+}

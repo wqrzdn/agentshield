@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "a": { "command": "python", "args": ["neg_a.py"] },
+    "b": { "command": "python", "args": ["-m", "json.tool"] },
+    "c": { "command": "python", "args": ["missing.py"] },
+    "d": { "command": "python", "args": ["../../../../outside.py"] }
+  }
+}

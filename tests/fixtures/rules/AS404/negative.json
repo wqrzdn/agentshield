@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "fine": { "command": "python", "args": ["fine.py"] }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "a": {
+      "command": "node",
+      "args": ["server.js"],
+      "env": { "GITHUB_TOKEN": "${GITHUB_TOKEN}", "LOG_LEVEL": "debug", "HOME_DIR": "${HOME}" }
+    },
+    "b": { "command": "docker", "args": ["run", "-e", "LOG_LEVEL=debug", "-e", "API_TOKEN", "example/mcp:1.0"] },
+    "c": { "command": "docker", "args": ["run", "--env-file", "config/app.env.example", "example/mcp:1.0"] }
+  }
+}

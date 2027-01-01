@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ok": {
+      "command": "npx",
+      "args": ["-y", "pkg@1.0.0"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+        "AWS_ACCESS_KEY_ID": "${env:AWS_ACCESS_KEY_ID}",
+        "OPENAI_API_KEY": "sk-xxxxxxxxxxxxxxxxxxxxxxxx",
+        "SLACK": "<your-slack-token>",
+        "EMPTY": "",
+        "NOTE": "AKIA is the prefix of AWS key IDs"
+      }
+    }
+  }
+}

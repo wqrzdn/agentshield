@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "a": { "command": "sh", "args": ["-c", "cd /srv && ./run"] },
+    "b": { "command": "/bin/bash", "args": ["-lc", "run-server"] },
+    "c": { "command": "cmd", "args": ["/c", "npx", "pkg@1.0.0"] },
+    "d": { "command": "powershell.exe", "args": ["-NoProfile", "-Command", "Run-Thing"] },
+    "e": { "command": "pwsh", "args": ["-EncodedCommand", "RkFLRTAwMDA="] }
+  }
+}

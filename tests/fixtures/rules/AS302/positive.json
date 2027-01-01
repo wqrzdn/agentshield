@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "a": { "url": "https://mcp.example.com", "headers": { "Authorization": "Bearer FAKE-EXAMPLE-0000" } },
+    "b": { "url": "https://mcp.example.com", "headers": { "X-API-Key": "FAKE-EXAMPLE-0000" } },
+    "c": {
+      "command": "npx",
+      "args": ["mcp-remote@1.0.0", "https://mcp.example.com", "--header", "Authorization: Bearer FAKE-EXAMPLE-0000"]
+    },
+    "d": { "url": "https://mcp.example.com", "headers": { "authorization": "Basic FAKEEXAMPLE0000" } }
+  }
+}

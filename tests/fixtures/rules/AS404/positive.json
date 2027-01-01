@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "deep": { "command": "python", "args": ["deep.py"] }
+  }
+}

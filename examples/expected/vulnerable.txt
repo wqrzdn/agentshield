@@ -1,0 +1,21 @@
+claude_desktop_config.json
+  5:16  medium   AS102 (github)  Server 'github' runs npx -y for unpinned package '@example/github-mcp': it is installed and executed without confirmation  [confidence: high]
+      at /mcpServers/github/args/0  fix: Pin the package to an exact version (pkg@1.2.3) or install it ahead of time and launch the installed binary.
+  5:22  medium   AS101 (github)  Server 'github' launches '@example/github-mcp' through npx without an exact version, so the code that runs can change between launches  [confidence: high]
+      at /mcpServers/github/args/1  fix: Pin an exact version (for example pkg@1.2.3, pkg==1.2.3) or an image digest (image@sha256:...), and update it deliberately.
+  6:16  high     AS001 (github)  Server 'github' has a hardcoded GitHub token in env GITHUB_TOKEN: ghp_... [redacted, 39 chars]  [confidence: high]
+      at /mcpServers/github/env/GITHUB_TOKEN  fix: Revoke the credential, then reference it from the environment (for example ${VAR}) or a secret store instead of writing it into the file.
+  10:16  medium   AS101 (files)  Server 'files' launches '@example/filesystem-mcp' through npx without an exact version, so the code that runs can change between launches  [confidence: high]
+      at /mcpServers/files/args/0  fix: Pin an exact version (for example pkg@1.2.3, pkg==1.2.3) or an image digest (image@sha256:...), and update it deliberately.
+  10:43  high     AS201 (files)  Server 'files' is given a filesystem root ('/').  [confidence: medium]
+      at /mcpServers/files/args/1  fix: Grant only the project directory the agent needs, ideally read-only, instead of the root or home directory.
+  14:16  medium   AS103 (shell)  Server 'shell' starts sh with an inline script  [confidence: high]
+      at /mcpServers/shell/args/0  fix: Launch the program directly with command and args; move multi-step setup into a reviewed script file.
+  14:22  high     AS104 (shell)  Server 'shell' downloads remote content and pipes it into an interpreter at launch  [confidence: high]
+      at /mcpServers/shell/args/1  fix: Download a pinned release, verify its checksum or signature, review it and run the local copy; do not pipe network content into an interpreter.
+  17:7  medium   AS301 (remote)  Server 'remote' connects to http://mcp.example.com without TLS.  [confidence: high]
+      at /mcpServers/remote/url  fix: Use an https:// (or wss://) endpoint, or reach the service over loopback.
+  18:20  medium   AS002 (remote)  Server 'remote': header 'Authorization' looks like a hardcoded credential (high-entropy literal EXAM... [redacted, 23 chars])  [confidence: medium]
+      at /mcpServers/remote/headers/Authorization  fix: If the value is a credential, rotate it and supply it through an environment reference or a secret store; if it is not, rename the setting.
+
+1 file(s) scanned: 9 finding(s); 4 server(s) found

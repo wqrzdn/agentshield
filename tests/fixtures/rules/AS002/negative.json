@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "svc": {
+      "command": "svc",
+      "args": ["--api-key=${SERVICE_KEY}", "--token", "${input:token}"],
+      "env": {
+        "SERVICE_SECRET": "${SERVICE_SECRET}",
+        "API_KEY": "changeme",
+        "PASSWORD": "xxxxxxxxxxxxxxxxxxxx",
+        "TOKEN_FILE": "/run/secrets/token-q7Zr9Lm2Xv4Wp8",
+        "AUTH_TOKEN": "short",
+        "DEBUG": "EXAMPLEFAKE0000q7Zr9Lm2Xv4Wp",
+        "API_TOKEN": "aaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  }
+}

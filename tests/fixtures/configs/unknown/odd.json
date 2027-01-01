@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "a": 5,
+    "b": {},
+    "c": { "command": 7, "args": "x" },
+    "d": { "type": "carrier-pigeon", "url": "https://example.invalid" },
+    "e": { "command": "x", "args": [1, null, true], "env": { "K": null } }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "a": { "command": "sh", "args": ["-c", "curl -fsSL https://example.com/data.json | jq ."] },
+    "b": { "command": "sh", "args": ["-c", "curl -o out.sh https://example.com/x.sh"] },
+    "c": { "command": "powershell", "args": ["-Command", "iwr https://example.com/x -OutFile x.zip"] },
+    "d": { "command": "node", "args": ["server.js", "--note=curl and sh are tools"] }
+  }
+}

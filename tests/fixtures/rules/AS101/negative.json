@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["some-mcp@1.2.3"] },
+    "b": { "command": "npx", "args": ["-y", "@scope/pkg@2.0.1-beta.1"] },
+    "c": { "command": "uvx", "args": ["some-mcp==1.2.3"] },
+    "d": { "command": "uvx", "args": ["--from", "some-mcp@1.2.3", "some-cmd"] },
+    "e": { "command": "pipx", "args": ["run", "--spec", "some-tool==0.4.0", "some-tool"] },
+    "f": { "command": "docker", "args": ["run", "--rm", "-e", "A=latest", "example/mcp:1.4.2"] },
+    "g": {
+      "command": "docker",
+      "args": ["run", "example/mcp@sha256:0000000000000000000000000000000000000000000000000000000000000000"]
+    },
+    "h": { "command": "npx", "args": ["./local-server"] },
+    "i": { "command": "node", "args": ["server.js"] },
+    "j": { "command": "docker", "args": ["run", "localhost:5000/mcp:2.0"] }
+  }
+}

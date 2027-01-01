@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "/"] },
+    "b": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "~"] },
+    "c": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "$HOME/"] },
+    "d": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "C:\\"] },
+    "e": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "%USERPROFILE%"] },
+    "f": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "/tmp/../"] },
+    "g": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "/home/alice"] },
+    "h": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "--root=D:/"] },
+    "i": { "command": "docker", "args": ["run", "-v", "~:/data", "example/mcp:1.0"] },
+    "j": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "C:\\Users\\alice\\"] },
+    "k": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "~/projects/.."] }
+  }
+}

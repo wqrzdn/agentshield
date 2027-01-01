@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "a": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-v", "/home/me/project:/work:ro", "example/mcp:1.0"]
+    },
+    "b": {
+      "command": "docker",
+      "args": ["run", "--network", "bridge", "--privileged=false", "example/mcp:1.0"]
+    },
+    "c": {
+      "command": "docker",
+      "args": ["run", "--mount", "type=volume,source=data,target=/d", "example/mcp:1.0"]
+    },
+    "d": { "command": "docker", "args": ["run", "example/mcp:1.0", "--network", "host"] }
+  }
+}

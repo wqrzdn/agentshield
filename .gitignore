@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+/agentshield.sarif
+STOP-NOW
+.hypothesis/
+
+# local working files, not part of the project
+/run_loop.sh
+/run_loop.ps1

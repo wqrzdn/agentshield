@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["-y", "some-mcp"] },
+    "b": { "command": "npx", "args": ["--yes", "@scope/pkg@latest"] }
+  }
+}

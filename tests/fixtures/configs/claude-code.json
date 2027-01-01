@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "events": { "type": "sse", "url": "https://example.invalid/sse" },
+    "api": { "type": "http", "url": "https://example.invalid/mcp" },
+    "local": { "command": "python", "args": ["server.py"], "cwd": "tools" }
+  }
+}

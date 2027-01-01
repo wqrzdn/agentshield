@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": ["@example/github-mcp@1.2.3"],
+      "env": { "GITHUB_TOKEN": "${GITHUB_TOKEN}" }
+    },
+    "files": {
+      "command": "npx",
+      "args": ["@example/filesystem-mcp@2.0.1", "./docs"]
+    },
+    "remote": {
+      "url": "https://mcp.example.com/sse",
+      "headers": { "Authorization": "Bearer ${env:MCP_TOKEN}" }
+    }
+  }
+}

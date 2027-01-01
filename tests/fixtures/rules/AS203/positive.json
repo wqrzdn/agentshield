@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "a": {
+      "command": "node",
+      "args": ["server.js"],
+      "env": { "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}" }
+    },
+    "b": {
+      "command": "node",
+      "args": ["server.js"],
+      "env": { "SOCK": "${env:SSH_AUTH_SOCK}" }
+    },
+    "c": { "command": "docker", "args": ["run", "-e", "GOOGLE_APPLICATION_CREDENTIALS", "example/mcp:1.0"] },
+    "d": { "command": "docker", "args": ["run", "--env-file", "/proc/self/environ", "example/mcp:1.0"] },
+    "e": { "command": "docker", "args": ["run", "--env-file=.env", "example/mcp:1.0"] },
+    "f": { "command": "docker", "args": ["run", "-e", "KEY=$DEPLOY_PRIVATE_KEY", "example/mcp:1.0"] }
+  }
+}

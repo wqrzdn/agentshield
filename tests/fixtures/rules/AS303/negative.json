@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "a": { "url": "https://mcp.example.com/mcp" },
+    "b": { "url": "https://mcp.example.com:443/mcp" },
+    "c": { "url": "https://mcp.example.com:8443/mcp" },
+    "d": { "url": "http://127.0.0.1:9999/mcp" },
+    "e": { "url": "http://localhost:4444/mcp" },
+    "f": { "url": "http://[::1]:5000/mcp" },
+    "g": { "command": "node", "args": ["server.js"] }
+  }
+}

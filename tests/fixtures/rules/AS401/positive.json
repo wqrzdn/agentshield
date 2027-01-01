@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "a": { "command": "python", "args": ["pos_a.py"] },
+    "b": { "command": "python3", "args": ["-u", "pos_b.py"] },
+    "c": { "command": "uv", "args": ["run", "pos_a.py"] }
+  }
+}

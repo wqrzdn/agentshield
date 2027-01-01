@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "a": { "url": "https://mcp.example.com", "headers": { "Authorization": "Bearer ${env:MCP_TOKEN}" } },
+    "b": { "url": "https://mcp.example.com", "headers": { "X-API-Key": "${input:api-key}" } },
+    "c": { "url": "https://mcp.example.com", "headers": { "Authorization": "Bearer <your-token>" } },
+    "d": { "url": "https://mcp.example.com", "headers": { "Authorization": "" } },
+    "e": { "url": "https://mcp.example.com", "headers": { "Content-Type": "application/json", "Accept": "text/event-stream" } },
+    "f": {
+      "command": "npx",
+      "args": ["mcp-remote@1.0.0", "https://mcp.example.com", "--header", "Authorization: Bearer ${MCP_TOKEN}"]
+    },
+    "g": { "url": "https://mcp.example.com", "headers": { "Authorization": "Bearer" } }
+  }
+}

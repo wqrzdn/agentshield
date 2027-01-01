@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "svc": {
+      "command": "svc",
+      "args": ["--api-key=EXAMPLEFAKE0000q7Zr9Lm2Xv"],
+      "env": { "SERVICE_SECRET": "EXAMPLEFAKE0000q7Zr9Lm2Xv4Wp" }
+    },
+    "remote": {
+      "url": "https://example.com/mcp",
+      "headers": { "Authorization": "Bearer EXAMPLEFAKE0000q7Zr9Lm2Xv4Wp" }
+    }
+  }
+}

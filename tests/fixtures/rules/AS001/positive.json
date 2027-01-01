@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "aws": {
+      "command": "npx",
+      "args": ["-y", "aws-mcp@1.2.3"],
+      "env": { "AWS_ACCESS_KEY_ID": "AKIAEXAMPLE0000FAKE1" }
+    },
+    "gh": {
+      "command": "gh-mcp",
+      "env": { "X": "ghp_EXAMPLEFAKE0000EXAMPLEFAKE0000abcd" }
+    },
+    "slack": { "command": "s", "args": ["--tok", "xoxb-EXAMPLE-0000-FAKE-0000"] },
+    "llm": { "command": "l", "env": { "K": "sk-EXAMPLEFAKE0000abcdefghijkl" } },
+    "key": { "command": "k", "env": { "PEM": "-----BEGIN RSA PRIVATE KEY-----\nFAKE0000\n" } },
+    "jwt": {
+      "url": "https://example.com/mcp",
+      "headers": { "X-Session": "eyJFAKE0000abc.eyJEXAMPLE0000.FAKE0000sig" }
+    }
+  }
+}

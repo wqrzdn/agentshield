@@ -1,0 +1,11 @@
+{
+  // Claude Desktop tolerates comments
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@1.0.0", "/workspace/project"],
+      "env": { "DEBUG": "1", "PORT": 8080 }
+    },
+    "remote": { "url": "https://example.invalid/mcp", "headers": { "X-Team": "demo" } },
+  }
+}

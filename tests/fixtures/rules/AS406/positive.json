@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["pos_a.js"] }
+  }
+}

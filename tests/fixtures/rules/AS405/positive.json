@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["pos_a.js"] },
+    "b": { "command": "tsx", "args": ["pos_b.ts"] },
+    "c": { "command": "node", "args": ["--no-warnings", "pos_b.ts"] }
+  }
+}

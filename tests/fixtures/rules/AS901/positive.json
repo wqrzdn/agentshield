@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "files": { "command": "echo", "args": ["a"] },
+    "files": { "command": "echo", "args": ["b"] }
+  }
+}

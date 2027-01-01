@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "./src"] },
+    "b": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "~/projects/demo"] },
+    "c": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "${workspaceFolder}"] },
+    "d": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "C:\\work\\demo"] },
+    "e": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "/srv/data/../app"] },
+    "f": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "/home/alice/work"] },
+    "g": { "command": "docker", "args": ["run", "-v", "./data:/data", "example/mcp:1.0"] },
+    "h": { "command": "node", "args": ["server.js", "--url=https://example.com/"] }
+  }
+}

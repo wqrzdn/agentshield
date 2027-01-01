@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "stream": { "url": "https://example.invalid/sse" },
+    "plain": { "url": "https://example.invalid/mcp" },
+    "tool": { "command": "uvx", "args": ["mcp-server-time==1.0.0"] }
+  }
+}

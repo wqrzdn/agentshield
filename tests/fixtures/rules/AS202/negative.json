@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["server.js", ".env.example"] },
+    "b": { "command": "node", "args": ["server.js", "--url", "https://example.com/.ssh/config"] },
+    "c": { "command": "node", "args": ["server.js", "./my.ssh/notes"] },
+    "d": { "command": "docker", "args": ["run", "--env-file", ".env", "example/mcp:1.0"] },
+    "e": { "command": "node", "args": ["server.js", "--env", "production"] },
+    "f": { "command": "node", "args": ["server.js", "./docs", "src/environment.ts"] }
+  }
+}

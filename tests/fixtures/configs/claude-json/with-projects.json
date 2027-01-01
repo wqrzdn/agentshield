@@ -1,0 +1,26 @@
+{
+  "numStartups": 42,
+  "installMethod": "FAKE-unrelated-state-UNRELATED_MARKER_0000",
+  "oauthAccount": { "emailAddress": "UNRELATED_MARKER_0000@example.invalid" },
+  "mcpServers": {
+    "user-fs": { "command": "npx", "args": ["-y", "@example/fs-server"] }
+  },
+  "projects": {
+    "/home/example/work/app": {
+      "allowedTools": [],
+      "history": [{ "display": "UNRELATED_MARKER_0000 prompt text" }],
+      "mcpServers": {
+        "local-api": {
+          "type": "http",
+          "url": "https://example.invalid/mcp",
+          "headers": { "Authorization": "Bearer FAKE0000EXAMPLEtokenvalue0000" }
+        }
+      }
+    },
+    "/home/example/work/clean": {
+      "allowedTools": [],
+      "mcpServers": {}
+    },
+    "/home/example/work/none": { "history": [] }
+  }
+}

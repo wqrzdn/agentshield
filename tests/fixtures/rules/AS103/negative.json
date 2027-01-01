@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "a": { "command": "bash", "args": ["./start.sh"] },
+    "b": { "command": "sh", "args": ["--version"] },
+    "c": { "command": "powershell", "args": ["-File", "start.ps1"] },
+    "d": { "command": "cmd", "args": ["start.cmd"] },
+    "e": { "command": "node", "args": ["-c", "x"] }
+  }
+}

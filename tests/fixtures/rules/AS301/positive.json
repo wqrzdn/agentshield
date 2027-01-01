@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "a": { "url": "http://mcp.example.com/sse", "type": "sse" },
+    "b": { "url": "http://203.0.113.7/mcp" },
+    "c": { "url": "ws://tools.example.org:9000/ws" },
+    "d": { "url": "HTTP://Example.com/mcp" }
+  }
+}

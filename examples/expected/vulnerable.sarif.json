@@ -1,0 +1,919 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "columnKind": "unicodeCodePoints",
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "toolExecutionNotifications": []
+        }
+      ],
+      "results": [
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/github/args/0",
+                  "kind": "member",
+                  "name": "github"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 16,
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'github' runs npx -y for unpinned package '@example/github-mcp': it is installed and executed without confirmation Recommendation: Pin the package to an exact version (pkg@1.2.3) or install it ahead of time and launch the installed binary."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "653b6d7b8ea545fe56b9fe666e802116"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/github/args/0",
+            "server": "github",
+            "severity": "medium"
+          },
+          "ruleId": "AS102",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/github/args/1",
+                  "kind": "member",
+                  "name": "github"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 22,
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'github' launches '@example/github-mcp' through npx without an exact version, so the code that runs can change between launches Recommendation: Pin an exact version (for example pkg@1.2.3, pkg==1.2.3) or an image digest (image@sha256:...), and update it deliberately."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "30b2e6a6105c651121c3c55c3ceb943e"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/github/args/1",
+            "server": "github",
+            "severity": "medium"
+          },
+          "ruleId": "AS101",
+          "ruleIndex": 3
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/github/env/GITHUB_TOKEN",
+                  "kind": "member",
+                  "name": "github"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 16,
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'github' has a hardcoded GitHub token in env GITHUB_TOKEN: ghp_... [redacted, 39 chars] Recommendation: Revoke the credential, then reference it from the environment (for example ${VAR}) or a secret store instead of writing it into the file."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "f615f94cce0a1106a4e1991446c46187"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/github/env/GITHUB_TOKEN",
+            "server": "github",
+            "severity": "high"
+          },
+          "ruleId": "AS001",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/files/args/0",
+                  "kind": "member",
+                  "name": "files"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 16,
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'files' launches '@example/filesystem-mcp' through npx without an exact version, so the code that runs can change between launches Recommendation: Pin an exact version (for example pkg@1.2.3, pkg==1.2.3) or an image digest (image@sha256:...), and update it deliberately."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "588a638f72e1ccd36561726747154fc0"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/files/args/0",
+            "server": "files",
+            "severity": "medium"
+          },
+          "ruleId": "AS101",
+          "ruleIndex": 3
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/files/args/1",
+                  "kind": "member",
+                  "name": "files"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 43,
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'files' is given a filesystem root ('/'). Recommendation: Grant only the project directory the agent needs, ideally read-only, instead of the root or home directory."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "916855c3c69dd3d5cbadc99f4a09adf7"
+          },
+          "properties": {
+            "confidence": "medium",
+            "jsonPointer": "/mcpServers/files/args/1",
+            "server": "files",
+            "severity": "high"
+          },
+          "ruleId": "AS201",
+          "ruleIndex": 8
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/shell/args/0",
+                  "kind": "member",
+                  "name": "shell"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 16,
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'shell' starts sh with an inline script Recommendation: Launch the program directly with command and args; move multi-step setup into a reviewed script file."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "3b3a4c7e996f216cdb45e199fcb5e71c"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/shell/args/0",
+            "server": "shell",
+            "severity": "medium"
+          },
+          "ruleId": "AS103",
+          "ruleIndex": 5
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/shell/args/1",
+                  "kind": "member",
+                  "name": "shell"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 22,
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'shell' downloads remote content and pipes it into an interpreter at launch Recommendation: Download a pinned release, verify its checksum or signature, review it and run the local copy; do not pipe network content into an interpreter."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "fb072ac1e23d750c514d416a0ff1f892"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/shell/args/1",
+            "server": "shell",
+            "severity": "high"
+          },
+          "ruleId": "AS104",
+          "ruleIndex": 6
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/remote/url",
+                  "kind": "member",
+                  "name": "remote"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 7,
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'remote' connects to http://mcp.example.com without TLS. Recommendation: Use an https:// (or wss://) endpoint, or reach the service over loopback."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "ca97048134b85ccf9575356b63b7ed69"
+          },
+          "properties": {
+            "confidence": "high",
+            "jsonPointer": "/mcpServers/remote/url",
+            "server": "remote",
+            "severity": "medium"
+          },
+          "ruleId": "AS301",
+          "ruleIndex": 11
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/mcpServers/remote/headers/Authorization",
+                  "kind": "member",
+                  "name": "remote"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "claude_desktop_config.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startColumn": 20,
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Server 'remote': header 'Authorization' looks like a hardcoded credential (high-entropy literal EXAM... [redacted, 23 chars]) Recommendation: If the value is a credential, rotate it and supply it through an environment reference or a secret store; if it is not, rename the setting."
+          },
+          "partialFingerprints": {
+            "agentshield/v1": "605f195692d24faa771a695e866aa4ba"
+          },
+          "properties": {
+            "confidence": "medium",
+            "jsonPointer": "/mcpServers/remote/headers/Authorization",
+            "server": "remote",
+            "severity": "medium"
+          },
+          "ruleId": "AS002",
+          "ruleIndex": 1
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "AgentShield",
+          "rules": [
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "A literal value in an env entry, command, argument, header or URL matches a well-known credential format (AWS access key ID, GitHub, GitLab, Slack, Hugging Face or npm token, Stripe, Google or sk- style API key, private key block or JSON Web Token). Anyone who can read the file can use the credential, and config files are often committed or shared."
+              },
+              "help": {
+                "text": "A literal value in an env entry, command, argument, header or URL matches a well-known credential format (AWS access key ID, GitHub, GitLab, Slack, Hugging Face or npm token, Stripe, Google or sk- style API key, private key block or JSON Web Token). Anyone who can read the file can use the credential, and config files are often committed or shared.\n\nWhy this severity: High severity: a usable credential in plain text is exposed to everyone with read access to the file or its history. High confidence: the formats are specific and filler such as sk-xxxx is excluded. Whether the credential is still valid cannot be known statically.\n\nRecommendation: Revoke the credential, then reference it from the environment (for example ${VAR}) or a secret store instead of writing it into the file."
+              },
+              "id": "AS001",
+              "name": "HardcodedCredentialInAKnownFormat",
+              "properties": {
+                "precision": "high",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Hardcoded credential in a known format"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "An env entry, header or flag has a credential-like name (token, secret, password, api key, authorization ...) and a literal value of at least 16 characters with Shannon entropy of at least 3.5 bits per character (2.5 for hex digits). It is probably a real credential, but the format is not one AgentShield recognises."
+              },
+              "help": {
+                "text": "An env entry, header or flag has a credential-like name (token, secret, password, api key, authorization ...) and a literal value of at least 16 characters with Shannon entropy of at least 3.5 bits per character (2.5 for hex digits). It is probably a real credential, but the format is not one AgentShield recognises.\n\nWhy this severity: Medium severity: if the value is a credential it is exposed like an AS001 credential, but the match is heuristic. Medium confidence: name plus entropy is a good but imperfect signal (random identifiers can look the same). Env references, placeholders, paths, URLs, values shorter than 16 characters and values already reported by AS001 are skipped.\n\nRecommendation: If the value is a credential, rotate it and supply it through an environment reference or a secret store; if it is not, rename the setting."
+              },
+              "id": "AS002",
+              "name": "Credential-NamedSettingHoldsAHigh-EntropyLiteral",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Credential-named setting holds a high-entropy literal"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "A URL contains a literal password in its userinfo (scheme://user:password@host), a token in place of the user name, or a credential-named query parameter (token, api_key, tavilyApiKey, sig ...). URLs are logged, cached and echoed far more often than headers or env values."
+              },
+              "help": {
+                "text": "A URL contains a literal password in its userinfo (scheme://user:password@host), a token in place of the user name, or a credential-named query parameter (token, api_key, tavilyApiKey, sig ...). URLs are logged, cached and echoed far more often than headers or env values.\n\nWhy this severity: High severity: credentials in URLs leak through logs, proxies and process listings in addition to the file itself. Medium confidence: query parameters named key or sig are occasionally public identifiers. Env references, placeholders and query values shorter than 8 characters are skipped, as are values AS001 already reports.\n\nRecommendation: Move the credential out of the URL into an environment reference or an Authorization header supplied from a secret store, and rotate it."
+              },
+              "id": "AS003",
+              "name": "CredentialEmbeddedInAUrl",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Credential embedded in a URL"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "The server is launched through a package runner (npx, npm exec, bunx, pnpm dlx, yarn dlx, uvx, uv tool run, pipx run) with a package that has no exact version, or through docker/podman run with an image that has no tag or the latest tag, and no digest. The code that runs can change whenever the publisher releases or the registry is compromised."
+              },
+              "help": {
+                "text": "The server is launched through a package runner (npx, npm exec, bunx, pnpm dlx, yarn dlx, uvx, uv tool run, pipx run) with a package that has no exact version, or through docker/podman run with an image that has no tag or the latest tag, and no digest. The code that runs can change whenever the publisher releases or the registry is compromised.\n\nWhy this severity: Medium severity: an unpinned launcher is a supply-chain exposure (the code can change without any edit to this file) but not a vulnerability by itself. High confidence: the missing pin is directly visible. Exact versions (1.2.3, ==1.2.3, @1.2.3), image digests, non-latest tags, local paths, URLs and environment references are not flagged.\n\nRecommendation: Pin an exact version (for example pkg@1.2.3, pkg==1.2.3) or an image digest (image@sha256:...), and update it deliberately."
+              },
+              "id": "AS101",
+              "name": "PackageRunnerOrContainerImageWithoutAPinnedVersion",
+              "properties": {
+                "precision": "high",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Package runner or container image without a pinned version"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "npx (or npm exec) is called with -y / --yes, which skips the install confirmation, for a package without an exact version. The host application starts the server unattended, so nobody ever sees or approves what gets downloaded."
+              },
+              "help": {
+                "text": "npx (or npm exec) is called with -y / --yes, which skips the install confirmation, for a package without an exact version. The host application starts the server unattended, so nobody ever sees or approves what gets downloaded.\n\nWhy this severity: Medium severity: combined with an unpinned package (AS101) the flag removes the last human checkpoint, but it is still a declared launch pattern, not a compromise; it is extremely common in MCP READMEs. High confidence: both conditions are visible in the arguments. A pinned package with -y is not flagged, since the downloaded code is then fixed.\n\nRecommendation: Pin the package to an exact version (pkg@1.2.3) or install it ahead of time and launch the installed binary."
+              },
+              "id": "AS102",
+              "name": "Auto-ConfirmedInstallOfAnUnpinnedPackage",
+              "properties": {
+                "precision": "high",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Auto-confirmed install of an unpinned package"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "The command is a shell (sh, bash, zsh, cmd, powershell, pwsh ...) given a script inline (-c, /c, -Command, -EncodedCommand). The real program is hidden inside a string, which is harder to review and is exposed to quoting and expansion problems. -EncodedCommand is reported with high severity because it hides the script from a reader entirely."
+              },
+              "help": {
+                "text": "The command is a shell (sh, bash, zsh, cmd, powershell, pwsh ...) given a script inline (-c, /c, -Command, -EncodedCommand). The real program is hidden inside a string, which is harder to review and is exposed to quoting and expansion problems. -EncodedCommand is reported with high severity because it hides the script from a reader entirely.\n\nWhy this severity: Medium severity: an inline shell is a declared capability to run arbitrary commands, and legitimate wrappers (cd && run) exist, so it is not an exploit. High confidence: the launcher form is unambiguous. Base64 -EncodedCommand is raised to high severity: it has little legitimate use in a hand-written config.\n\nRecommendation: Launch the program directly with command and args; move multi-step setup into a reviewed script file."
+              },
+              "id": "AS103",
+              "name": "ServerStartedThroughAnInlineShellCommand",
+              "properties": {
+                "precision": "high",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Server started through an inline shell command"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "An argument contains a download-and-execute pattern: curl or wget piped into a shell or interpreter, bash <(curl ...), eval \"$(curl ...)\", or PowerShell iwr/irm piped into iex. Whatever the remote host serves at launch time is run with the user's rights."
+              },
+              "help": {
+                "text": "An argument contains a download-and-execute pattern: curl or wget piped into a shell or interpreter, bash <(curl ...), eval \"$(curl ...)\", or PowerShell iwr/irm piped into iex. Whatever the remote host serves at launch time is run with the user's rights.\n\nWhy this severity: High severity: the server's behaviour is decided by a remote host at every launch, with no version, hash or review in between. This is a declared capability, not proof that the remote content is hostile. High confidence: the patterns are specific; plain downloads (curl -o file) and pipes into data tools (jq) are not matched.\n\nRecommendation: Download a pinned release, verify its checksum or signature, review it and run the local copy; do not pipe network content into an interpreter."
+              },
+              "id": "AS104",
+              "name": "CommandDownloadsRemoteContentAndExecutesIt",
+              "properties": {
+                "precision": "high",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Command downloads remote content and executes it"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "A docker/podman run command uses --privileged, bind-mounts the host root or a drive root, mounts the Docker or Podman socket, adds all capabilities or SYS_ADMIN, or shares the host network or process namespace (--network host, --pid host). Each of these removes an isolation boundary the container would otherwise provide."
+              },
+              "help": {
+                "text": "A docker/podman run command uses --privileged, bind-mounts the host root or a drive root, mounts the Docker or Podman socket, adds all capabilities or SYS_ADMIN, or shares the host network or process namespace (--network host, --pid host). Each of these removes an isolation boundary the container would otherwise provide.\n\nWhy this severity: High severity for --privileged, root mounts, the engine socket and broad capabilities: they give the container effectively full control of the host. --network host and --pid host are reported as medium: they expose host-local services and processes but not the filesystem. These are declared capabilities; AgentShield cannot tell whether the image abuses them. High confidence: the flags are explicit.\n\nRecommendation: Drop --privileged, added capabilities and the engine socket, mount only the project directory read-only, and use a published port instead of host networking."
+              },
+              "id": "AS105",
+              "name": "ContainerLaunchedWithHost-LevelAccess",
+              "properties": {
+                "precision": "high",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Container launched with host-level access"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "A server argument names the filesystem root, a drive root or a user's home directory (for example `/`, `~`, `$HOME`, `C:\\`, `%USERPROFILE%`). For servers that take an allowed-directory list this grants access to everything below it."
+              },
+              "help": {
+                "text": "A server argument names the filesystem root, a drive root or a user's home directory (for example `/`, `~`, `$HOME`, `C:\\`, `%USERPROFILE%`). For servers that take an allowed-directory list this grants access to everything below it.\n\nWhy this severity: High for a filesystem or drive root, medium for a home directory: the home holds SSH keys, cloud credentials and browser data. Confidence is medium because the argument is not always an access grant (it may be a search start or a read-only option) and AgentShield does not know the server's semantics. It is a declared capability, not evidence of misuse.\n\nRecommendation: Grant only the project directory the agent needs, ideally read-only, instead of the root or home directory."
+              },
+              "id": "AS201",
+              "name": "FilesystemAccessGrantedToARootOrHomeDirectory",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Filesystem access granted to a root or home directory"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "fullDescription": {
+                "text": "A server argument or container mount points at a location that typically holds credentials: .ssh, .aws, .gnupg, .kube, browser profiles, .netrc or a .env file."
+              },
+              "help": {
+                "text": "A server argument or container mount points at a location that typically holds credentials: .ssh, .aws, .gnupg, .kube, browser profiles, .netrc or a .env file.\n\nWhy this severity: High: these locations commonly hold long-lived secrets, so exposing them to an agent-driven tool widens the blast radius of any prompt injection or malicious server. Medium confidence: the path may be a deliberate, read-only use (for example a kube MCP server that needs its kubeconfig) and AgentShield cannot see what the server does with it. Declared capability, not a demonstrated leak.\n\nRecommendation: Mount or pass only the specific file the server needs (read-only), or use a scoped, short-lived credential instead of the whole credential directory."
+              },
+              "id": "AS202",
+              "name": "CredentialStoreOrBrowserProfilePathInServerArguments",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "8.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Credential store or browser profile path in server arguments"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "A server receives the host environment wholesale (a container --env-file of a .env file or /proc/*/environ) or is handed a variable that normally carries a broad cloud or SSH credential (AWS_SECRET_ACCESS_KEY, SSH_AUTH_SOCK, GOOGLE_APPLICATION_CREDENTIALS, *_PRIVATE_KEY and similar)."
+              },
+              "help": {
+                "text": "A server receives the host environment wholesale (a container --env-file of a .env file or /proc/*/environ) or is handed a variable that normally carries a broad cloud or SSH credential (AWS_SECRET_ACCESS_KEY, SSH_AUTH_SOCK, GOOGLE_APPLICATION_CREDENTIALS, *_PRIVATE_KEY and similar).\n\nWhy this severity: Medium: forwarding ambient credentials lets the server act with the user's full cloud or SSH identity rather than a scoped token. Confidence is medium because the forwarding may be intended and AgentShield cannot see whether the server needs it. A `--env-file` of a project .env file is lowered to low severity. Passing a single, scoped API token by reference is *not* reported.\n\nRecommendation: Pass only the variables the server needs, preferably scoped, short-lived tokens, and avoid forwarding cloud, SSH or kubeconfig credentials."
+              },
+              "id": "AS203",
+              "name": "WholesaleOrSensitiveEnvironmentPassthrough",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Wholesale or sensitive environment passthrough"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "A server URL, or the URL given to mcp-remote, uses http:// (or ws://) with a host that is not localhost, a 127.0.0.0/8 address or ::1. Traffic, including any tokens in it, is not encrypted or authenticated in transit."
+              },
+              "help": {
+                "text": "A server URL, or the URL given to mcp-remote, uses http:// (or ws://) with a host that is not localhost, a 127.0.0.0/8 address or ::1. Traffic, including any tokens in it, is not encrypted or authenticated in transit.\n\nWhy this severity: Medium: a network attacker on the path can read or alter tool calls and results, and results flow straight into the agent's context. Not high because the path may be a trusted private network. Confidence is high because the scheme is stated literally in the file. Loopback endpoints are never reported.\n\nRecommendation: Use an https:// (or wss://) endpoint, or reach the service over loopback."
+              },
+              "id": "AS301",
+              "name": "RemoteServerReachedOverUnencryptedHttp",
+              "properties": {
+                "precision": "high",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Remote server reached over unencrypted http"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "An Authorization, Proxy-Authorization, X-API-Key or similarly named header (in `headers` or as a `--header 'Name: value'` argument) carries a literal value instead of an environment or input reference."
+              },
+              "help": {
+                "text": "An Authorization, Proxy-Authorization, X-API-Key or similarly named header (in `headers` or as a `--header 'Name: value'` argument) carries a literal value instead of an environment or input reference.\n\nWhy this severity: Medium: a credential in a config file is copied with the file, ends up in version control and is readable by anything that can read the file. Medium confidence: the value may be a non-secret identifier. Complements AS001/AS002, which examine value format and entropy: values they already report are skipped here, so AS302 adds the lower-entropy and short literals in credential headers. Output shows only the redacted form.\n\nRecommendation: Reference the credential from the environment (`${env:NAME}`) or a prompted input (`${input:id}`), and rotate the value if it was committed."
+              },
+              "id": "AS302",
+              "name": "HardcodedAuthorizationOrApi-KeyHeader",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Hardcoded Authorization or API-key header"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "A non-loopback server URL names a bare IP address, or a port other than 80, 443, 8080, 8443."
+              },
+              "help": {
+                "text": "A non-loopback server URL names a bare IP address, or a port other than 80, 443, 8080, 8443.\n\nWhy this severity: Low severity and low confidence: IP-literal hosts cannot carry a verifiable TLS name and are common for throwaway or attacker-run infrastructure, but they are equally common for internal services and development machines. This is a prompt to confirm who runs the endpoint, not evidence of a problem. Loopback endpoints are never reported.\n\nRecommendation: Confirm the endpoint's owner and prefer a named https:// host on a standard port."
+              },
+              "id": "AS303",
+              "name": "RemoteEndpointIsAnIpLiteralOrUsesAnUnusualPort",
+              "properties": {
+                "precision": "low",
+                "security-severity": "3.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Remote endpoint is an IP literal or uses an unusual port"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "The launch line turns off certificate verification: NODE_TLS_REJECT_UNAUTHORIZED=0, PYTHONHTTPSVERIFY=0, GIT_SSL_NO_VERIFY, NPM_CONFIG_STRICT_SSL=false, or an `--insecure` / `--no-check-certificate` flag (or `-k` on a curl command)."
+              },
+              "help": {
+                "text": "The launch line turns off certificate verification: NODE_TLS_REJECT_UNAUTHORIZED=0, PYTHONHTTPSVERIFY=0, GIT_SSL_NO_VERIFY, NPM_CONFIG_STRICT_SSL=false, or an `--insecure` / `--no-check-certificate` flag (or `-k` on a curl command).\n\nWhy this severity: Medium: without verification any on-path attacker can impersonate the server an https:// URL names, defeating the point of TLS. Not high because the setting is often a deliberate workaround for an internal certificate and AgentShield cannot tell which hosts it affects. Confidence is high because the setting is explicit. `-k` is only recognised for curl, where its meaning is certain.\n\nRecommendation: Trust the issuing CA instead (for example NODE_EXTRA_CA_CERTS) and remove the setting that disables verification."
+              },
+              "id": "AS304",
+              "name": "TlsCertificateVerificationDisabled",
+              "properties": {
+                "precision": "high",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "TLS certificate verification disabled"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "A local Python MCP server calls subprocess with shell=True, os.system, os.popen, subprocess.getoutput or asyncio.create_subprocess_shell. The code can hand a string to a shell, so any tool argument that reaches it may be interpreted as shell syntax."
+              },
+              "help": {
+                "text": "A local Python MCP server calls subprocess with shell=True, os.system, os.popen, subprocess.getoutput or asyncio.create_subprocess_shell. The code can hand a string to a shell, so any tool argument that reaches it may be interpreted as shell syntax.\n\nWhy this severity: Medium: shell execution is a declared capability, and tool arguments are model-controlled, but a static scan does not show that untrusted data reaches the call. Confidence is medium because the call is exact but its inputs are not tracked; it drops to low when the command is a plain literal.\n\nRecommendation: Pass an argument list to subprocess without shell=True and validate inputs; avoid os.system and os.popen."
+              },
+              "id": "AS401",
+              "name": "ServerSourceCanRunShellCommands",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Server source can run shell commands"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "A local Python MCP server calls eval, exec or compile on a value that is not a string literal, so it can run code assembled at run time."
+              },
+              "help": {
+                "text": "A local Python MCP server calls eval, exec or compile on a value that is not a string literal, so it can run code assembled at run time.\n\nWhy this severity: Medium: dynamic evaluation is a declared capability that turns any controllable input into code execution, but whether the input is controllable is not established. Literal arguments are not reported. Confidence is medium because names are resolved syntactically only.\n\nRecommendation: Replace eval/exec with explicit parsing (for example ast.literal_eval or json) or a dispatch table."
+              },
+              "id": "AS402",
+              "name": "ServerSourceEvaluatesDynamicCode",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Server source evaluates dynamic code"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "fullDescription": {
+                "text": "A local Python MCP server calls pickle/marshal loaders or yaml.load without a safe loader. Deserializing untrusted bytes with these can execute code."
+              },
+              "help": {
+                "text": "A local Python MCP server calls pickle/marshal loaders or yaml.load without a safe loader. Deserializing untrusted bytes with these can execute code.\n\nWhy this severity: Medium: the loaders are code-execution capable by design, but many uses read only trusted local files, which a static scan cannot tell apart. Confidence is medium for that reason.\n\nRecommendation: Use json or yaml.safe_load for untrusted data; only unpickle data you produced and can authenticate."
+              },
+              "id": "AS403",
+              "name": "ServerSourceUsesUnsafeDeserialization",
+              "properties": {
+                "precision": "medium",
+                "security-severity": "5.5",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Server source uses unsafe deserialization"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "A local Python or JS/TS file launched by a server could not be analysed (too large, not valid Python or unreadable), or only in part (a statement nested too deeply, a JS call too long to examine), so AS401-AS406 may have missed calls in it."
+              },
+              "help": {
+                "text": "A local Python or JS/TS file launched by a server could not be analysed (too large, not valid Python or unreadable), or only in part (a statement nested too deeply, a JS call too long to examine), so AS401-AS406 may have missed calls in it.\n\nWhy this severity: Info: a coverage note, not a weakness. High confidence: the reason is known exactly.\n\nRecommendation: Review the file manually, or fix the syntax error and scan again."
+              },
+              "id": "AS404",
+              "name": "ServerSourceFileNotFullyAnalysed",
+              "properties": {
+                "precision": "high",
+                "security-severity": "1.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Server source file not fully analysed"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "A local JavaScript/TypeScript MCP server appears to call child_process.exec or execSync with a command string that is not a literal (template string with substitutions, concatenation or a variable), or spawn/execFile with shell: true. Found by a text heuristic, not a parser."
+              },
+              "help": {
+                "text": "A local JavaScript/TypeScript MCP server appears to call child_process.exec or execSync with a command string that is not a literal (template string with substitutions, concatenation or a variable), or spawn/execFile with shell: true. Found by a text heuristic, not a parser.\n\nWhy this severity: Low severity and low confidence: shell execution is a declared capability, but this is a lexical match without a JS parser or data flow, so it can miss calls and can match code that never receives untrusted input. Literal command strings are not reported.\n\nRecommendation: Use execFile or spawn with an argument array and no shell, and validate any tool argument before it reaches a command."
+              },
+              "id": "AS405",
+              "name": "NodeServerSourceMayRunShellCommands",
+              "properties": {
+                "precision": "low",
+                "security-severity": "3.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Node server source may run shell commands"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "A local JavaScript/TypeScript MCP server appears to call eval or new Function on a value that is not a string literal. Found by a text heuristic, not a parser."
+              },
+              "help": {
+                "text": "A local JavaScript/TypeScript MCP server appears to call eval or new Function on a value that is not a string literal. Found by a text heuristic, not a parser.\n\nWhy this severity: Low severity and low confidence: dynamic evaluation is a declared capability, but this is a lexical match without a JS parser or data flow. Literal arguments are not reported.\n\nRecommendation: Replace eval/new Function with JSON.parse or an explicit dispatch table."
+              },
+              "id": "AS406",
+              "name": "NodeServerSourceMayEvaluateDynamicCode",
+              "properties": {
+                "precision": "low",
+                "security-severity": "3.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Node server source may evaluate dynamic code"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "An object contains the same key twice. JSON parsers disagree about which value wins (AgentShield keeps the last), so what the host application runs may differ from what a reviewer reads."
+              },
+              "help": {
+                "text": "An object contains the same key twice. JSON parsers disagree about which value wins (AgentShield keeps the last), so what the host application runs may differ from what a reviewer reads.\n\nWhy this severity: Low severity: duplicates are usually an editing mistake, but they can also hide a value from a reviewer, so this is more than informational. High confidence: the parser reports duplicates exactly.\n\nRecommendation: Remove the duplicate key so the file has exactly one value."
+              },
+              "id": "AS901",
+              "name": "DuplicateJsonKey",
+              "properties": {
+                "precision": "high",
+                "security-severity": "3.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Duplicate JSON key"
+              }
+            },
+            {
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "fullDescription": {
+                "text": "A value in the file has a shape AgentShield does not understand (for example a server entry that is not an object, or an unknown transport type). It was skipped, so it was not audited."
+              },
+              "help": {
+                "text": "A value in the file has a shape AgentShield does not understand (for example a server entry that is not an object, or an unknown transport type). It was skipped, so it was not audited.\n\nWhy this severity: Info severity: this is a coverage note, not a weakness. High confidence: the loader knows exactly which value it skipped.\n\nRecommendation: Check the entry against the host application's documentation."
+              },
+              "id": "AS902",
+              "name": "UnrecognisedConfigurationShape",
+              "properties": {
+                "precision": "high",
+                "security-severity": "1.0",
+                "tags": [
+                  "security",
+                  "mcp"
+                ]
+              },
+              "shortDescription": {
+                "text": "Unrecognised configuration shape"
+              }
+            }
+          ],
+          "version": "0.1.1"
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

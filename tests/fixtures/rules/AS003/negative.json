@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "db": {
+      "command": "db-mcp",
+      "args": ["postgres://admin:${DB_PASSWORD}@db.example.com/app", "postgres://admin@db.example.com/app"]
+    },
+    "remote": { "url": "https://example.com/mcp?api_key=${API_KEY}&page=2&token=short" },
+    "ph": { "url": "https://user:changeme@example.com/mcp?key=<your-key>" }
+  }
+}

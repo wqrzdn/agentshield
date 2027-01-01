@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "a": { "command": "node", "args": ["neg_a.js"] },
+    "b": { "command": "node", "args": ["missing.js"] },
+    "c": { "command": "node", "args": ["../../../../outside.js"] }
+  }
+}

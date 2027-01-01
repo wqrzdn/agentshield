@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "a": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "~/.ssh"] },
+    "b": { "command": "docker", "args": ["run", "-v", "/home/alice/.aws:/root/.aws:ro", "example/mcp:1.0"] },
+    "c": { "command": "npx", "args": ["-y", "@example/server-filesystem@1.0.0", "C:\\Users\\alice\\.gnupg"] },
+    "d": { "command": "node", "args": ["server.js", "--kubeconfig=/home/alice/.kube/config"] },
+    "e": { "command": "node", "args": ["server.js", "--profile", "~/.config/google-chrome/Default"] },
+    "f": { "command": "node", "args": ["server.js", "--dotenv", "./.env"] },
+    "g": { "command": "node", "args": ["server.js", "C:\\Users\\alice\\AppData\\Local\\Google\\Chrome\\User Data"] },
+    "h": { "command": "node", "args": ["server.js", ".env.production"] },
+    "i": { "command": "node", "args": ["server.js", "~/.netrc"] }
+  }
+}

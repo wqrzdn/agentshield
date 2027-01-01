@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "a": { "url": "https://203.0.113.7/mcp" },
+    "b": { "url": "https://mcp.example.com:9443/mcp" },
+    "c": { "url": "https://[2001:db8::1]/mcp" },
+    "d": { "url": "https://198.51.100.9:4444/mcp" }
+  }
+}
